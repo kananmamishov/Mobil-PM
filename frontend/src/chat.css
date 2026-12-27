@@ -1,0 +1,15 @@
+/* Yalnız paketin öz dəyişənləri: çat saytın əsas rəngində olsun. */
+:root {
+  --chat--color--primary: #0b6b5d;
+  --chat--color--primary-shade-50: #095a4e;
+  --chat--color--primary--shade-100: #074a40;
+  --chat--color--secondary: #0b6b5d;
+  --chat--color-secondary-shade-50: #095a4e;
+  --chat--color-light: #f3f6f5;
+  --chat--color-dark: #17211f;
+  --chat--border-radius: 12px;
+  --chat--header--background: #0b6b5d;
+  --chat--header--color: #fff;
+  --chat--heading--font-size: 1.3rem;
+  --chat--input--send--button--background-hover: #fff;
+}

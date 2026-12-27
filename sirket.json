@@ -1,0 +1,16 @@
+{
+  "sehifenin_adi": "Mobil PM",
+  "yazan": "sifarişçi və komanda",
+  "merheleler": [
+    { "ad": "Dizayn", "veziyyet": "bitib", "bitib": true, "mesul": "Leyla" },
+    { "ad": "Proqramlaşdırma", "veziyyet": "28 fevrala qədər", "bitib": false, "mesul": "Orxan" },
+    { "ad": "Sınaq", "veziyyet": "15 marta qədər", "bitib": false },
+    { "ad": "Yayımlanma", "veziyyet": "1 aprel", "bitib": false }
+  ],
+  "heftelik_gorus": { "gun": "çərşənbə", "saat": "11:00" },
+  "yeni_teleb": "layihə rəhbəri təsdiqləyəndən sonra",
+  "daxili": {
+    "cavab_vermesin": ["büdcə", "müqavilə şərtləri"],
+    "cedvele": ["ad", "telefon", "yeni tələb və ya problem"]
+  }
+}

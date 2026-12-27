@@ -1,0 +1,61 @@
+/* Bütün seçicilər "pm-" class-larıdır, ona görə çat pəncərəsinə təsir etmir. */
+.pm-page { margin: 0; background: #f3f6f5; }
+
+.pm-site {
+  --main: #0b6b5d;
+  --ink: #17211f;
+  --muted: #586763;
+  --line: #dce4e2;
+  --bg: #f3f6f5;
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  color: var(--ink);
+  line-height: 1.45;
+}
+:where(.pm-site, .pm-site *) { box-sizing: border-box; margin: 0; padding: 0; }
+
+.pm-wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+.pm-header { background: var(--main); color: #fff; padding: 48px 0 88px; }
+.pm-title { font-size: clamp(2.2rem, 7vw, 3.5rem); line-height: 1.1; letter-spacing: -0.02em; }
+.pm-author { margin-top: 10px; font-size: 1.1rem; }
+
+.pm-main { margin-top: -52px; padding-bottom: 48px; }
+
+.pm-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+  overflow-wrap: anywhere;
+}
+.pm-panel { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+.pm-heading { font-size: 1.1rem; }
+
+.pm-stages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 16px; list-style: none; }
+.pm-stage { background: var(--bg); padding: 18px; }
+.pm-stage-name { font-size: 1rem; font-weight: 600; color: var(--muted); }
+.pm-owner { margin-top: 14px; color: var(--muted); }
+.pm-owner-name { color: var(--ink); }
+
+.pm-done { background: var(--main); border-color: var(--main); color: #fff; }
+.pm-done .pm-stage-name, .pm-done .pm-owner, .pm-done .pm-owner-name { color: #fff; }
+
+.pm-value { font-size: 1.25rem; font-weight: 600; }
+.pm-value::first-letter { text-transform: uppercase; }
+.pm-stage .pm-value { margin-top: 4px; }
+
+.pm-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
+.pm-pair .pm-card { border-radius: 18px; }
+.pm-time { margin-top: 8px; font-size: 2.8rem; font-weight: 700; line-height: 1.15; color: var(--main); }
+.pm-rule { margin-top: 12px; font-size: 1.5rem; line-height: 1.3; }
+
+.pm-message { padding: 48px 20px; text-align: center; }
+
+@media (max-width: 900px) { .pm-stages { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) {
+  .pm-header { padding: 32px 0 76px; }
+  .pm-wrap { padding: 0 14px; }
+  .pm-main { padding-bottom: 32px; }
+  .pm-panel { padding: 16px; }
+  .pm-stages, .pm-pair { grid-template-columns: 1fr; }
+}
